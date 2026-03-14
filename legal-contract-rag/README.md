@@ -14,7 +14,6 @@ Requires Python 3.10+ and an OpenAI API key.
 git clone <repo-url> && cd legal-contract-rag
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env          # then edit .env and add your OPENAI_API_KEY
 python ingest.py              # chunk, embed, and store the contracts
 python main.py                # start the interactive console
 ```
